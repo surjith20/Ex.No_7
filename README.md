@@ -191,4 +191,3 @@ The experiment improved understanding of prompt engineering and demonstrated how
 
 The prompt-based Personal Productivity Assistant was successfully developed as a prototype concept using ChatGPT. Different prompting techniques were implemented and their outputs were analyzed. The experiment demonstrated how LLMs can support daily task management, scheduling, wellness recommendations, and personalized problem-solving.
 
-Experiment 7 – Completed
